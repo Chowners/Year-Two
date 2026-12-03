@@ -1,0 +1,35 @@
+div:nth-child(3n) { transform: rotate(-1deg); }
+div:nth-child(2n) { transform: rotate(1.2deg); }
+
+html {
+  height: 100%;
+  width: 100%;
+}
+
+div {
+    width: 250px;
+    float: left;
+    background-color: #c5c5c5fa;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin: 20px 20px 0 0;
+    transition: transform 0.25s linear;
+    transform: rotate(-0.5deg);
+}
+
+div:hover {
+  z-index: 1;
+  transform: rotate(6deg) scale(1.15);
+}
+
+h2 {
+  font-size: 25px;
+  color: rgb(255, 31, 31);
+  margin-bottom: 10px;
+  font-family: Nosifer, sans-serif;
+}
+
+.water-birds {
+  color: aqua;
+}

@@ -1,0 +1,40 @@
+/* Version 2 additions - add these to the end of form-style.css */
+
+body {
+    /*Sets the font*/
+    font-family: Arial, sans-serif;
+}
+
+form {
+    /*Sets the max width of the form box*/
+    max-width: 450px;
+}
+
+label {
+    /*Makes the buttons sit next to 
+    each other instead of vertically*/
+    display: inline-block;
+    width: 100px;
+    text-align: right;
+}
+
+input[type="text"] {
+    width: 175px;
+    margin: 5px;
+}
+
+.buttons {
+    /*Sets the whitespace around the buttons
+    exactly 105px because thats the width of
+    the label and the margin combined*/
+    margin: 5px 0 5px 105px;
+}
+
+.error {
+    border: 2px solid red;
+}
+
+#errors {
+    color: #b00020;
+    white-space: pre-line;
+}

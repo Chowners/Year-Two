@@ -1,0 +1,92 @@
+.navbar {
+    background-color: rgb(243, 204, 144);
+    height: auto;
+    margin-left: -3%;
+    margin-right: -3%;
+    padding: 10px;
+    margin-bottom: 4%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+body {
+    padding-left: 3%;
+    padding-right: 3%;
+    background-color: rgb(255, 223, 176);
+}
+
+footer {
+    margin-top: 10%;
+    margin-left: -3%;
+    margin-right: -3%;
+    background-color: rgb(243, 204, 144);
+}
+
+.banana-image {
+    height: 100px;
+    padding-right: 10px;
+}
+
+.title-name {
+    font-family: roboto;
+    margin-bottom: 4%;
+}
+
+.card {
+    opacity: 92%;
+    height: 95%;
+    margin: 1%;
+}
+
+.card:hover {
+    opacity: 100%;
+    transform: scale(1.03);
+}
+
+.sub-paragraph {
+    margin-top: -20px;
+    margin-bottom: 20px;
+}
+
+.card-img {
+    width: 100%;
+    max-width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-img:hover {
+    outline: solid rgb(64, 64, 64);
+}
+
+#skeleton-card {
+    background: linear-gradient(black, rgb(162, 0, 0));
+}
+
+#banana-boom-card {
+    background: linear-gradient(#FFF200, #FFB700);
+}
+
+#toilet-terror-card {
+    background: linear-gradient(white, grey);
+}
+
+.cool-mode {
+    font-family: nosifer;
+    font-size: 20px;
+    color: red;
+}
+
+.banana-mode {
+    font-family: Bangers;
+    font-size: 24px;
+    color: #2d2d2d;
+}
+
+.toilet-mode {
+    font-family: fredoka;
+    font-size: 24px;
+}
