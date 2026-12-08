@@ -19,6 +19,7 @@
             }
         }
 
+        // create user and call functions from its class
         $person = new User();
         print( $person->name() . "<br>");
         print( $person->age() . "<br>");
