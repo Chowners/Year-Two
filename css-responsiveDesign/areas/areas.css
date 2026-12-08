@@ -1,0 +1,55 @@
+body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100dvh;
+    grid-template-areas:
+    "sidebar banner banner"
+    "sidebar body omain";
+
+    grid-template-rows:
+        50%
+        50%;
+
+    grid-template-columns: 
+        50%
+        1fr
+        1fr;
+
+    padding: 11px;
+}
+
+banner {
+    grid-area: banner;
+    background-color: tomato;
+    margin: 11px;
+    display: grid;
+    place-items: center;
+}
+
+main {
+    grid-area: body;
+    background-color: tomato;
+    margin: 11px;
+    display: grid;
+    place-items: center;
+}
+
+sidebar {
+    grid-area: sidebar;
+    background-color: tomato;
+    margin: 11px;
+    display: grid;
+    place-items: center;   
+}
+
+h1 {
+    color: white;
+}
+
+omain {
+    grid-area: omain;
+    background-color: tomato;
+    margin: 11px;
+    display: grid;
+    place-items: center;  
+}

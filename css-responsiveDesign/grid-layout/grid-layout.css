@@ -1,0 +1,48 @@
+body {
+    display: grid;
+    min-height: 100dvh;
+
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: auto 1fr 1fr 1fr;
+
+    grid-template-areas:
+        "block1 block2 block5"
+        "block1 block3 block5"
+        "block1 block4 block6";
+
+    margin: 0;
+    padding: 11px;
+}
+
+.block {
+    display: grid;
+    place-items: center;
+
+    margin: 11px;
+    border: 5px solid black;
+}
+
+.block1 {
+    grid-area: block1;
+}
+
+.block2 {
+    grid-area: block2;
+}
+
+.block3 {
+    grid-area: block3;
+}
+
+.block4 {
+    grid-area: block4;
+}
+
+.block5 {
+    grid-area: block5;
+}
+
+.block6 {
+    grid-area: block6;
+}
+

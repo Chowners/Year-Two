@@ -1,0 +1,30 @@
+.row {
+    background-color: turquoise;
+}
+
+body {
+    display: flow-root;
+}
+
+.col-12.col-md-9 {
+    height: 100vh;
+}
+
+.col-12.col-md-3 {
+    background-color: rgb(169, 92, 205);
+}
+
+.container {
+    background-color: blanchedalmond;
+}
+
+.navbar {
+    background-color: blanchedalmond;
+}
+
+#banana {
+    height: 120px;
+    width: 120px;
+    float: left;
+    margin: 4px;
+}

@@ -1,0 +1,37 @@
+.usercard {
+    font-size: 40px;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 18rem;
+}
+
+.card-title {
+    color: blue;
+}
+
+.card {
+    background-color: #f1efef;
+}
+
+.abc{
+    color: rgb(114, 99, 99);
+}
+
+.pfp {
+    position: relative;
+    top: -50px;
+    margin-bottom: -50px;
+}
+
+.banner {
+    width: 100%;
+    height: auto;
+    display: block;
+}

@@ -1,0 +1,48 @@
+body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100dvh;
+    grid-template-areas:
+    "navbar navbar"
+    "sidebar banner"
+    "sidebar body"
+    "footer footer";
+
+    grid-template-rows:
+        auto
+        auto
+        1fr
+        auto;
+
+    grid-template-columns: 
+        auto
+        1fr;
+
+    background-color: rgb(85, 34, 104);
+    padding: 10px;
+}
+
+nav {
+    grid-area: navbar;
+    background-color: rgb(149, 149, 239);
+}
+
+banner {
+    grid-area: banner;
+    background-color: aqua;
+}
+
+main {
+    grid-area: body;
+    background-color: rgba(127, 255, 212, 0.626);
+}
+
+sidebar {
+    grid-area: sidebar;
+    background-color: rgb(226, 43, 220);
+}
+
+footer {
+    grid-area: footer;
+    background-color: brown;
+}

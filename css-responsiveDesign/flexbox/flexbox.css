@@ -1,0 +1,25 @@
+.container{
+    display: flex;
+    height: 95vh;
+    border: 5px solid black;
+    flex-wrap: nowrap;
+}
+.box{
+    width: 150px;
+    height: 150px;
+    font-size: 8em;
+    text-align: center;
+    border-radius: 15px;
+}
+#box1{
+    background-color: hsla(0, 100%, 70%, 0.456);
+}
+#box2{
+    background-color: hsla(52, 100%, 70%, 0.474);
+}
+#box3{
+    background-color: hsla(111, 100%, 70%, 0.542);
+}
+#box4{
+    background-color: hsla(201, 100%, 70%, 0.505);
+}

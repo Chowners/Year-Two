@@ -1,0 +1,18 @@
+.container {
+  padding: 80px 120px;
+}
+
+body {
+  background-color: gray;
+}
+
+.person {
+  opacity: 0.8;
+  border: 7px solid transparent;
+  margin-bottom: 25px;  
+}
+
+.person:hover {
+  opacity: 1;
+  border-color: #aa8f8f;
+}
