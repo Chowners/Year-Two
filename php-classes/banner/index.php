@@ -1,6 +1,7 @@
 <?php
     require_once "banner.php";
 
+    // create the banners
     $a = new Banner("Your report was approved.", "alert-success");
     $b = new Banner("Your password expires soon.", "alert-warning");
     $c = new Banner("The server is on fire.", "alert-danger");
