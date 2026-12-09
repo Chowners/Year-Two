@@ -23,11 +23,11 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
 </head>
 <body class="container mt-4">
-    // greet user with name and number of alerts
+    <!-- greet user with name and number of alerts -->
     <h1>Welcome back, <?= $user->getName() ?>!</h1>
     <p>You have <?= count($messages) ?> messages to action:</p>
 
-    // print each of the alerts
+    <!-- print each of the alerts -->
     <?php
         foreach ( $messages as $message) {
             print( $message );
