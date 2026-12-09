@@ -1,7 +1,10 @@
 <?php
     require_once "banner.php";
 
-    $b = new Banner("hello");
+    $a = new Banner("hello");
+    $b = new Banner("Your report was approved.", "alert-success");
+    $c = new Banner("Your password expires soon.", "alert-warning");
+    $d = new Banner("The server is on fire.", "alert-danger");
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -13,6 +16,9 @@
 </head>
 <body class="container mt-4">
     <h1>Inbox</h1>
+    <?= $a ?>
     <?= $b ?>
+    <?= $c ?>
+    <?= $d ?>
 </body>
 </html>
