@@ -1,10 +1,9 @@
 <?php
     require_once "banner.php";
 
-    $a = new Banner("hello");
-    $b = new Banner("Your report was approved.", "alert-success");
-    $c = new Banner("Your password expires soon.", "alert-warning");
-    $d = new Banner("The server is on fire.", "alert-danger");
+    $a = new Banner("Your report was approved.", "alert-success");
+    $b = new Banner("Your password expires soon.", "alert-warning");
+    $c = new Banner("The server is on fire.", "alert-danger");
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -19,6 +18,5 @@
     <?= $a ?>
     <?= $b ?>
     <?= $c ?>
-    <?= $d ?>
 </body>
 </html>
