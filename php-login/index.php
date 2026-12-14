@@ -7,7 +7,7 @@
 </head>
 <body>
     <h1>Hello World!</h1>
-    <a href="sign-up.php">A</a>
-    <a href="login.php">B</a>
+    <a href="sign-up.php">Sign Up</a>
+    <a href="login.php">Login</a>
 </body>
 </html>
