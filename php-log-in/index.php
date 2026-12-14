@@ -8,6 +8,6 @@
 <body>
     <h1>Hello World!</h1>
     <a href="sign-up.php">A</a>
-    <a href="sign-up-action.php">B</a>
+    <a href="login.php">B</a>
 </body>
 </html>
