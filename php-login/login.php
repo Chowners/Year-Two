@@ -9,12 +9,12 @@
 </head>
 <body>
     <h1>Log In</h1>
-    <form action="login-action.php" method="$_POST">
-        <label for="email">Email address</label><br>    
-        <input id="email" name="email" type="email"></input><br><br>
+    <form action="login-action.php" method="POST">
+        <label for="email" class="form-label">Email address</label><br>    
+        <input id="email" name="email" type="email" class="form-control"></input><br><br>
 
-        <label for="password">Password</label><br>    
-        <input id="password" name="password" type="password"></input><br>
+        <label for="password" class="form-label">Password</label><br>    
+        <input id="password" name="password" type="password" class="form-control"></input><br>
 
         <br><button type="submit" class="btn btn-primary">Login</button>
     </form>
