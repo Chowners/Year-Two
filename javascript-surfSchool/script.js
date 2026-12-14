@@ -12,32 +12,32 @@ const summaryBox = document.getElementById("summaryBox");
 /* Check the form when user tries to submit it */
 function validateForm(event) {
     event.preventDefault();
-    errorBox.textContent = "";
+    errorBox.value = "";
     name.style.border = "";
     packages.style.border = "";
     people.style.border = "";
     errorBox.style.border = "";    
     // trim() removes spaces from start and end
     if (name.value.trim() === "") {
-        errorBox.textContent += "\nNo name entered!";
+        errorBox.value += "\nNo name entered!";
         name.style.border = "2px red solid";  
         errorBox.style.border = "2px red solid";          
         return;
     }
     if (packages.value.trim() === "") {
-        errorBox.textContent += "\nNo package selected!";
+        errorBox.value += "\nNo package selected!";
         packages.style.border = "2px red solid";            
         errorBox.style.border = "2px red solid";
         return;
     }
     if (people.value < 1 || people.value > 8 || people.value % 1 !== 0) {
-        errorBox.textContent += "\nEnter between 1 and 8 people!";
+        errorBox.value += "\nEnter between 1 and 8 people!";
         people.style.border = "2px red solid"; 
         errorBox.style.border = "2px red solid";
         return;           
     }
     if (packages.value.trim() === "2" && people.value.trim() > 2) {
-        errorBox.textContent += "\nPrivate package cannot have more than two people!";
+        errorBox.value += "\nPrivate package cannot have more than two people!";
         packages.style.border = "2px red solid";            
         people.style.border = "2px red solid";  
         errorBox.style.border = "2px red solid";
@@ -84,7 +84,7 @@ function calculatePrice(form) {
 
 /* Clear the boxes */
 function boxClearer(event) {
-    errorBox.textContent = "";
+    errorBox.value = "";
     errorBox.style.border = "";
     name.style.border = "";
     packages.style.border = "";
