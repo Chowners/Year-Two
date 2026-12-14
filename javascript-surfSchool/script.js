@@ -12,32 +12,32 @@ const summaryBox = document.getElementById("summaryBox");
 /* Check the form when user tries to submit it */
 function validateForm(event) {
     event.preventDefault();
-    errorBox.value = "";
+    errorBox.textContent = "";
     name.style.border = "";
     packages.style.border = "";
     people.style.border = "";
     errorBox.style.border = "";    
     // trim() removes spaces from start and end
     if (name.value.trim() === "") {
-        errorBox.value += "\nNo name entered!";
+        errorBox.textContent += "\nNo name entered!";
         name.style.border = "2px red solid";  
         errorBox.style.border = "2px red solid";          
         return;
     }
     if (packages.value.trim() === "") {
-        errorBox.value += "\nNo package selected!";
+        errorBox.textContent += "\nNo package selected!";
         packages.style.border = "2px red solid";            
         errorBox.style.border = "2px red solid";
         return;
     }
     if (people.value < 1 || people.value > 8 || people.value % 1 !== 0) {
-        errorBox.value += "\nEnter between 1 and 8 people!";
+        errorBox.textContent += "\nEnter between 1 and 8 people!";
         people.style.border = "2px red solid"; 
         errorBox.style.border = "2px red solid";
         return;           
     }
     if (packages.value.trim() === "2" && people.value.trim() > 2) {
-        errorBox.value += "\nPrivate package cannot have more than two people!";
+        errorBox.textContent += "\nPrivate package cannot have more than two people!";
         packages.style.border = "2px red solid";            
         people.style.border = "2px red solid";  
         errorBox.style.border = "2px red solid";
@@ -63,7 +63,7 @@ function calculatePrice(form) {
             default:
                 message = "Enter a value!";
         }
-        summaryBox.value = message;
+        summaryBox.textContent = message;
     } else {
         switch (packages.value.trim()) {
             case "1":
@@ -78,13 +78,14 @@ function calculatePrice(form) {
             default:
                 message = "Enter a value!";
         }
-        summaryBox.value = message;        
+        summaryBox.textContent = message;        
     }
 }
 
 /* Clear the boxes */
 function boxClearer(event) {
-    errorBox.value = "";
+    errorBox.textContent = "";
+    summaryBox.textContent = "";
     errorBox.style.border = "";
     name.style.border = "";
     packages.style.border = "";
