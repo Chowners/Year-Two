@@ -16,7 +16,7 @@
         <label for="password">Password</label><br>    
         <input id="password" name="password" type="password"></input><br>
 
-        <button type="submit" class="btn btn-primary">Login</button>
+        <br><button type="submit" class="btn btn-primary">Login</button>
     </form>
 </body>
 </html>
