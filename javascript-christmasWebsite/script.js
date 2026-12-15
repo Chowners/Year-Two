@@ -8,7 +8,7 @@ const messages = [
     "The generation of random numbers is too important to be left to chance.",
     "You are not expected to understand this.",
     "Computers are useless. They can only give you answers.",
-    "In case of fire, git commit, git push, and leave the building.",
+    "In case of fire, git commit, git push, and git out of there.",
     "The road to hell is paved with good intentions and bad documentation.",
     "If at first you don't succeed, redefine success.",
     "A computer lets you make more mistakes faster than any invention in human history, with the possible exceptions of handguns and tequila.",
@@ -28,5 +28,5 @@ const messages = [
     "You can do anything, but not everything.",
     "The first rule of intelligent tinkering is to save all the parts.",
     "When all else fails, read the manual.",
-    "Fortune favors the bold, but fortune cookies favor everyone."
+    "Fortune favours the bold, but fortune cookies favour everyone."
 ];

@@ -5,3 +5,8 @@
 body {
     background-color: green;
 }
+
+.buttons button {
+    width: 15vw;
+    height: 10vh;
+}
