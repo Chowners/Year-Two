@@ -1,3 +1,4 @@
+
 const messages = [
     "You will be attacked by a grue.",
     "A journey of a thousand miles begins with a broken fan belt and a flat tire.",
@@ -30,3 +31,14 @@ const messages = [
     "When all else fails, read the manual.",
     "Fortune favours the bold, but fortune cookies favour everyone."
 ];
+
+const doors = document.querySelectorAll(".door");
+const messageBox = document.querySelector("#messageBox");
+
+doors.forEach(function (door) {
+    door.addEventListener("click", function() {
+        const day = Number(door.id.replace("door", ""));
+        messageBox.textContent = messages[day - 1];
+        door.classList.add("open");
+    });
+});
